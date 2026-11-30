@@ -1,125 +1,63 @@
-<h1 align="center">
-  Hi 👋, I'm <span style="color:#58A6FF;">Senosi Gomaa 🔥❤️</span>
-</h1>
-
-<h3 align="center">
-  Mobile Application Developer • Flutter & Android Native 💻🔥
-</h3>
+<h1 align="center">Hi, I'm Senosi Gomaa 👋</h1>
+<h3 align="center">Flutter Mobile Developer • Android & iOS</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=32&pause=1000&color=58A6FF&center=true&vCenter=true&width=900&lines=Building+Modern+Mobile+Applications;Flutter+%7C+Android+Native;Kotlin+%7C+Java+%7C+Dart;Clean+Architecture+Enthusiast;Firebase+%7C+REST+APIs+%7C+UI%2FUX;Building+Scalable+Production-Ready+Apps" />
-</p>
-
-<h3 align="center">
-Flutter & Android Native Developer • Building Modern Mobile Applications
-</h3>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Flutter-Developer-blue?style=for-the-badge&logo=flutter" />
-  <img src="https://img.shields.io/badge/Android%20Native-Kotlin%20%7C%20Java-green?style=for-the-badge&logo=android" />
-  <img src="https://img.shields.io/badge/Dart-Programming-blue?style=for-the-badge&logo=dart" />
-  <img src="https://img.shields.io/badge/Kotlin-Programming-purple?style=for-the-badge&logo=kotlin" />
-  <img src="https://img.shields.io/badge/Firebase-Backend-orange?style=for-the-badge&logo=firebase" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
+  <img src="https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white" />
 </p>
 
 <p align="center">
-Mobile Application Developer from Egypt 🇪🇬 focused on building scalable, responsive, and production-ready applications using Flutter and Android Native technologies.
+Flutter developer from Giza, Egypt 🇪🇬. Since 2024 I've shipped <b>10+ production apps</b> to the App Store and Google Play
+for clients in <b>Egypt, Saudi Arabia and Kuwait</b>: e-commerce, delivery, education, home services and restaurant POS systems.
 </p>
 
 ---
 
-## 👨‍💻 About Me
+## 💼 Where I work
 
-- 📱 Mobile Application Developer
-- 🚀 Flutter & Android Native Developer
-- 🎨 Specialized in Modern UI/UX
-- 🔥 Building real-world production applications
-- ⚡ Working with REST APIs & Firebase
-- 🧠 Interested in Clean Architecture & Performance
-- 🤖 Developing Android Native applications with Kotlin & Java
-- 💳 Working with Payment Integrations
-- 🔔 Implementing Push Notifications & Real-time Features
-- 💼 Worked on real client projects
-- 🎥 Sharing development content & tech experiences
+- **Smart Lead Tech** · Flutter Mobile Developer · 2024 – Present
+- **TtaKka** · Flutter Developer: restaurant, inventory & POS systems · 2025 – Present
+- **EgyGuests** · Mobile Engineer, part-time · 2025 – Present
 
----
+## 📱 Apps live on the stores
 
-## 🛠 Tech Stack
+| App | What it does | Store |
+|---|---|---|
+| **Moqra'a** | Quran learning: live circles, audio submissions, attendance, teacher reports (Saudi Arabia) | [App Store](https://apps.apple.com/eg/app/%D9%85%D9%82%D8%B1%D8%A3%D8%A9-%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D9%84%D9%86-%D8%AA%D8%A8%D9%88%D8%B1/id6770647661) |
+| **Meshareeb** | Drinks delivery with wallet and promo codes (Kuwait) | [Google Play](https://play.google.com/store/apps/details?id=com.vavisa.app.meshareeb) |
+| **Flore** | Flowers & gifting e-commerce with Apple Pay and Mada | [App Store](https://apps.apple.com/eg/app/flore-%D9%81%D9%84%D9%88%D8%B1/id6478376490) |
+| **EgyGuests** | Home services: customer app and provider app | [Customer](https://play.google.com/store/apps/details?id=com.egyguests.customer) · [Provider](https://play.google.com/store/apps/details?id=com.egyguests.provider) |
+| **TtaKka** | Restaurant POS suite: cashier, customer, driver, kitchen | [Cashier](https://play.google.com/store/apps/details?id=com.ttakka.cashier) · [Customer](https://play.google.com/store/apps/details?id=com.ttakka.customer) · [Driver](https://play.google.com/store/apps/details?id=com.ttakka.driver) · [Kitchen](https://play.google.com/store/apps/details?id=com.ttakka.kitchen) |
 
-### 📱 Mobile Development
+More projects on my portfolio 👉 **[senosigomaa.site](https://senosigomaa.site/)**
 
-- Flutter
-- Dart
-- Android Native
-- Kotlin
-- Java
-- Android SDK
+## 🛠 Tech stack
 
-### 🔌 Backend & APIs
+- **Mobile:** Flutter, Dart, Android, iOS
+- **Architecture:** Clean Architecture, BLoC, Provider, Repository Pattern
+- **APIs & services:** REST APIs, JSON, Firebase, Authentication, Push Notifications, Google Maps
+- **Payments:** Apple Pay, Mada, card payments, in-app wallet
+- **UI:** Figma to Flutter, responsive pixel-accurate UI, Arabic RTL & bilingual apps, animations
+- **Tools:** Git, GitHub, Postman, Android Studio, Xcode, VS Code
+- **Release:** App Store & Google Play publishing
 
-- REST APIs
-- Firebase
-- Authentication
-- Push Notifications
-- Real-time Services
-- Payment Integration
-- API Integration
+## 🎓 Training
 
-### 🏗 Architecture
+- Flutter Development Diploma, Route IT Training Center (2025)
+- Computer Science, Faculty of Computers and Information, Thebes Academy
 
-- Clean Architecture
-- MVVM
-- State Management
-- Repository Pattern
-- Dependency Injection
-- Responsive UI
-- Scalable Application Architecture
-
-### 🧰 Tools
-
-- Git & GitHub
-- Postman
-- Swagger
-- Figma
-- VS Code
-- Windsurf
-- Android Studio
-- Firebase Console
-
----
-
-## 📊 GitHub Stats
+## 📊 GitHub stats
 
 <p align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=senosigomaa&show_icons=true&theme=tokyonight" />
 </p>
 
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=senosigomaa&theme=tokyonight" />
-</p>
+## 📫 Contact
 
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=senosigomaa&label=Profile%20views&color=0e75b6&style=flat" />
-</p>
-
-## 🌍 Connect With Me
-
-📧 Email:  
-senosigomaa1@gmail.com
-
-🌐 Portfolio:  
-https://senosigomaa.site/
-
-💬 WhatsApp:  
-https://wa.me/201222136361
-
-🐙 GitHub:  
-https://github.com/senosigomaa
-
-𝕏 X.com:  
-https://x.com/senosigomaa1
-
-💼 LinkedIn:  
-https://www.linkedin.com/in/senosi-gomaa-b96579249/
+- 📧 senosigomaa1@gmail.com
+- 🌐 [senosigomaa.site](https://senosigomaa.site/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/senosi-gomaa-b96579249/)
+- 💬 [WhatsApp](https://wa.me/201206667376)
